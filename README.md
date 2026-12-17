@@ -55,6 +55,10 @@ If the game stutters, lower `CameraResolution` in `BepInEx/config/io.daxcess.lcv
 ./release.sh      # maintainer: build and publish a GitHub release
 ```
 
+## Upstream
+
+The aim is to get these fixes into LCVR itself. Ready-to-post issue text: [docs/LCVR-ISSUE.md](docs/LCVR-ISSUE.md). Background: [docs/UPSTREAM.md](docs/UPSTREAM.md).
+
 ## Licence
 
 MIT for this repo's code. LCVR is GPL-3.0 and BepInEx is LGPL-2.1; they are downloaded from Thunderstore, not redistributed here.
