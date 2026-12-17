@@ -13,6 +13,8 @@ curl -fsSLO https://github.com/roylet/lcvr-steamframe/releases/latest/download/i
 bash install.sh
 ```
 
+Tested on a Steam Frame (SteamOS 0.5.11, Proton 11.0 ARM64, SteamVR 2.19.5) with Lethal Company build 22825947.
+
 Then, once, in Steam: **Lethal Company → Properties → General → Launch options**:
 
 ```
@@ -34,7 +36,7 @@ The installer downloads pinned, checksum-verified copies of **BepInExPack 5.4.23
 
 ## Controls
 
-The game sees the Frame controllers as Oculus Touch controllers, so LCVR's default Touch bindings apply. The bumpers and d-pad can't be mapped.
+The game sees the Frame controllers as Oculus Touch controllers, so LCVR's default Touch bindings apply. The bumpers and d-pad can't be mapped yet; native Frame controller support is planned ([docs/FRAME-CONTROLLERS.md](docs/FRAME-CONTROLLERS.md)).
 - Interact: point and pull the right trigger or grip.
 - Use item: right trigger.
 - Terminal: point at the VR keyboard and pull the trigger. The keyboard is enlarged for the Frame.
